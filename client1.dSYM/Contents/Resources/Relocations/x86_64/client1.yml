@@ -1,0 +1,12 @@
+---
+triple:          'x86_64-apple-darwin'
+binary-path:     client1
+relocations:
+  - { offset: 0x26, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x0, symBinAddr: 0x1000007E0, symSize: 0x130 }
+  - { offset: 0x76, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x0, symBinAddr: 0x1000007E0, symSize: 0x130 }
+  - { offset: 0x102, size: 0x8, addend: 0x0, symName: _makeSocket, symObjAddr: 0x130, symBinAddr: 0x100000910, symSize: 0x250 }
+  - { offset: 0x18F, size: 0x8, addend: 0x0, symName: _sendStuff, symObjAddr: 0x380, symBinAddr: 0x100000B60, symSize: 0xA0 }
+  - { offset: 0x1E1, size: 0x8, addend: 0x0, symName: __OSSwapInt16, symObjAddr: 0x420, symBinAddr: 0x100000C00, symSize: 0x20 }
+  - { offset: 0x209, size: 0x8, addend: 0x0, symName: _openFile, symObjAddr: 0x440, symBinAddr: 0x100000C20, symSize: 0x130 }
+  - { offset: 0x25E, size: 0x8, addend: 0x0, symName: _rtrim, symObjAddr: 0x570, symBinAddr: 0x100000D50, symSize: 0x63 }
+...

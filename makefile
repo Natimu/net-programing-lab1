@@ -2,6 +2,8 @@
 
 CC = gcc
 OBJCS = client1.c
+OBJCS2 = server1.c
+
 
 CFLAGS =  -g -Wall
 # setup for system
